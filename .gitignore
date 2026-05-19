@@ -1,0 +1,25 @@
+# Build output
+target/
+dist/
+*.class
+
+# Bundled build tools (install locally; not tracked)
+apache-maven-3.9.6/
+wix311-binaries/
+wix-toolset/
+
+# IDE / OS
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+*.wixpdb
+cab*.cab
+
+# Python (parent workspace tooling)
+.venv/
